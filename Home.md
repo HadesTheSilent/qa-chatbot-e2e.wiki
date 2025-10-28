@@ -29,6 +29,6 @@ Este projeto serve como uma demonstração prática de:
 
 ## 🔗 Links Úteis
 
-- [Repositório principal](https://github.com/seu-usuario/qa-chatbot-e2e)
+- [Repositório principal](https://github.com/HadesTheSilent/qa-chatbot-e2e)
 - [Guia de contribuição](CONTRIBUTING.md)
 - [Changelog](CHANGELOG.md)
